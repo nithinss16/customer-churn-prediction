@@ -1,0 +1,6 @@
+venv/
+WA_Fn-UseC_-Telco-Customer-Churn.csv
+__pycache__/
+*.pyc
+.DS_Store
+high_risk_customers.csv
